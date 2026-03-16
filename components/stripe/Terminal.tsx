@@ -115,7 +115,7 @@ export function Terminal() {
     }, 12);
 
     return () => clearInterval(typeInterval);
-  }, [activeTab]);
+  }, [activeExample.code]);
 
   const handleCopy = () => {
     copyToClipboard(activeExample.code);
