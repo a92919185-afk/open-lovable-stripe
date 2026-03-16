@@ -26,8 +26,8 @@ const robotoMono = Roboto_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Open Lovable v3",
-  description: "Re-imagine any website in seconds with AI-powered website builder.",
+  title: "Nexus - Financial infrastructure for the internet",
+  description: "Nexus powers online payments, billing, and financial operations for ambitious companies worldwide.",
 };
 
 export default function RootLayout({
