@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 /**
  * Stripe-Inspired Design System
  * Minimalist, modern, clean aesthetic

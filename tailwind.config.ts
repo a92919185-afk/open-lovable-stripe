@@ -55,6 +55,7 @@ const themeConfig: Config = {
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/stripe/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
     "./components-new/**/*.{js,ts,jsx,tsx,mdx}",
     "./styling-reference/ai-ready-website/app/**/*.{ts,tsx}",
